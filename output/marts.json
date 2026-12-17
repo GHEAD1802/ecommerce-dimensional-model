@@ -1,0 +1,75 @@
+{
+  "sales_rows": 256,
+  "inventory_rows": 126,
+  "category_sales": [
+    {
+      "category_name": "Footwear",
+      "order_lines": 47,
+      "units_sold": 110,
+      "net_sales": 13648.91,
+      "avg_order_line_value": 290.4
+    },
+    {
+      "category_name": "Outerwear",
+      "order_lines": 26,
+      "units_sold": 68,
+      "net_sales": 12026.34,
+      "avg_order_line_value": 462.55
+    },
+    {
+      "category_name": "Home",
+      "order_lines": 98,
+      "units_sold": 246,
+      "net_sales": 11139.58,
+      "avg_order_line_value": 113.67
+    },
+    {
+      "category_name": "Fitness",
+      "order_lines": 85,
+      "units_sold": 228,
+      "net_sales": 8051.52,
+      "avg_order_line_value": 94.72
+    }
+  ],
+  "channel_sales": [
+    {
+      "channel_name": "Marketplace",
+      "order_lines": 88,
+      "units_sold": 238,
+      "discounts": 981.21,
+      "net_sales": 15251.41
+    },
+    {
+      "channel_name": "Web",
+      "order_lines": 79,
+      "units_sold": 204,
+      "discounts": 908.21,
+      "net_sales": 15009.75
+    },
+    {
+      "channel_name": "Mobile App",
+      "order_lines": 89,
+      "units_sold": 210,
+      "discounts": 837.71,
+      "net_sales": 14605.19
+    }
+  ],
+  "low_stock": [
+    {
+      "date_key": "2026-11-21",
+      "product_id": "P004",
+      "product_name": "Desk Lamp",
+      "units_on_hand": 12,
+      "units_reserved": 10,
+      "available_units": 2
+    },
+    {
+      "date_key": "2026-11-21",
+      "product_id": "P006",
+      "product_name": "Water Bottle",
+      "units_on_hand": 31,
+      "units_reserved": 25,
+      "available_units": 6
+    }
+  ]
+}
