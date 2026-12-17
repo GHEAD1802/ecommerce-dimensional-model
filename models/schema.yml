@@ -1,0 +1,23 @@
+version: 2
+
+models:
+  - name: fact_sales
+    description: Synthetic order-line sales fact.
+    columns:
+      - name: order_id
+        tests: [unique, not_null]
+      - name: product_id
+        tests:
+          - relationships:
+              to: ref('dim_product')
+              field: product_id
+      - name: net_amount
+        tests: [not_null]
+
+  - name: mart_category_sales
+    description: Category-level sales mart for retail analytics.
+    columns:
+      - name: category_name
+        tests: [unique, not_null]
+      - name: net_sales
+        tests: [not_null]
